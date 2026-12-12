@@ -11,7 +11,7 @@
 8. **The buyer's surname is not spoken.** Virtual Yallourn names him (Roger Ries); the pronunciation of "Ries" could not be checked, so the narration says "a buyer" / "its new owner".
 9. **No sound effect under the house moving, no machinery.** The user asked for effects only if clean and needed; the drawn trucks need none.
 10. **Next episode:** the plan names Whyalla, so the film ends "Next time on Works Town: Whyalla."
-11. **Length:** 10:39, a little under the plan's 11–13 minutes; the checked material ran to this length without padding.
+11. **Length:** 10:53, a little under the plan's 11–13 minutes; the checked material ran to this length without padding.
 
 ## Facts and sources
 | Fact in the film | Source |
@@ -55,7 +55,7 @@
 | 10 March 2021: closure mid-2028, four years early (was 2032) | EnergyAustralia; AEMO; Energy Council |
 | Mine to become a pit lake | EnergyAustralia DMRP; Planning Victoria EES referral |
 
-## Quotes (read aloud by voice actors; the card names the speaker)
+## Quotes (the narrator reads them and says who said them; the card names the speaker and source)
 - Meredith Fletcher: "Whenever Yallourn people were together they talked Yallourn." — Latrobe Valley Express, 2017.
 - A Yallourn resident in *Born to Die* (1974): "It's not born to die it's born to live and it's living now" — as quoted in Peter Read, *Returning to Nothing* (1996).
 - Veronica and Rod Barfoot: "It was the standard weatherboard with tile roof design and the SEC regulation all white plaster walls and ceiling." — Virtual Yallourn, 2021.
