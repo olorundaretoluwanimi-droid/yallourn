@@ -1,0 +1,718 @@
+[
+ {
+  "id": "h01",
+  "chapter": "hook",
+  "voice": "elevenlabs_nQrhhugoT2bDFBfb4NDd",
+  "text": "This house was built in nineteen thirty, at twenty-one Church Street. For forty-seven years, the families who lived in it worked in the coal mine and the power station.",
+  "subs": [
+   "This house was built in 1930, at 21 Church Street.",
+   "For forty-seven years, the families who lived in it",
+   "worked in the coal mine and the power station."
+  ]
+ },
+ {
+  "id": "h02",
+  "chapter": "hook",
+  "voice": "elevenlabs_nQrhhugoT2bDFBfb4NDd",
+  "text": "In nineteen seventy-seven, its roof tiles came off. It was cut into four pieces, loaded onto trucks, and driven sixty kilometres east.",
+  "subs": [
+   "In 1977, its roof tiles came off.",
+   "It was cut into four pieces, loaded onto trucks,",
+   "and driven sixty kilometres east."
+  ]
+ },
+ {
+  "id": "h03",
+  "chapter": "hook",
+  "voice": "elevenlabs_nQrhhugoT2bDFBfb4NDd",
+  "text": "It's still standing. Church Street isn't.",
+  "subs": [
+   "It's still standing. Church Street isn't."
+  ]
+ },
+ {
+  "id": "h04",
+  "chapter": "hook",
+  "voice": "elevenlabs_nQrhhugoT2bDFBfb4NDd",
+  "text": "Neither is the rest of the town. The ground it stood on was dug out, for the coal underneath.",
+  "subs": [
+   "Neither is the rest of the town.",
+   "The ground it stood on was dug out,",
+   "for the coal underneath."
+  ]
+ },
+ {
+  "id": "h05",
+  "chapter": "hook",
+  "voice": "elevenlabs_nQrhhugoT2bDFBfb4NDd",
+  "text": "The state built this town to power the state. Then it fed the town to the power station. And in twenty twenty-eight, that power station shuts down too.",
+  "subs": [
+   "The state built this town to power the state.",
+   "Then it fed the town to the power station.",
+   "And in 2028, that power station shuts down too."
+  ]
+ },
+ {
+  "id": "h06",
+  "chapter": "hook",
+  "voice": "elevenlabs_nQrhhugoT2bDFBfb4NDd",
+  "text": "This is Yallawn.",
+  "subs": [
+   "This is Yallourn."
+  ]
+ },
+ {
+  "id": "h07",
+  "chapter": "hook",
+  "voice": "elevenlabs_nQrhhugoT2bDFBfb4NDd",
+  "text": "This is Works Town.",
+  "subs": [
+   "This is Works Town."
+  ]
+ },
+ {
+  "id": "a01",
+  "chapter": "c1",
+  "voice": "elevenlabs_nQrhhugoT2bDFBfb4NDd",
+  "text": "This is Bry-akka-lung Country, of the Gunn-eye-kur-nye nation: the La-trobe Valley, about a hundred and twenty-five kilometres east of Melbourne.",
+  "subs": [
+   "This is Braiakaulung Country, of the Gunaikurnai nation:",
+   "the Latrobe Valley,",
+   "about 125 kilometres east of Melbourne."
+  ]
+ },
+ {
+  "id": "a02",
+  "chapter": "c1",
+  "voice": "elevenlabs_nQrhhugoT2bDFBfb4NDd",
+  "text": "Under the valley lies brown coal. Soft, wet, and close to the surface.",
+  "subs": [
+   "Under the valley lies brown coal.",
+   "Soft, wet, and close to the surface."
+  ]
+ },
+ {
+  "id": "a03",
+  "chapter": "c1",
+  "voice": "elevenlabs_nQrhhugoT2bDFBfb4NDd",
+  "text": "In nineteen twenty-one, General Sir John Mon-ash became chairman of Victoria's new State Electricity Commission, the SEC. That February, it turned the first soil for a power station beside the La-trobe River.",
+  "subs": [
+   "In 1921, General Sir John Monash became chairman",
+   "of Victoria's new State Electricity Commission, the SEC.",
+   "That February, it turned the first soil",
+   "for a power station beside the Latrobe River."
+  ]
+ },
+ {
+  "id": "a04",
+  "chapter": "c1",
+  "voice": "elevenlabs_nQrhhugoT2bDFBfb4NDd",
+  "text": "Beside the power station, the Commission planned a town. There were few cars, so the workers would walk: to the mine, the power station, and the briquette factory.",
+  "subs": [
+   "Beside the power station, the Commission planned a town.",
+   "There were few cars, so the workers would walk:",
+   "to the mine, the power station, and the briquette factory."
+  ]
+ },
+ {
+  "id": "a05",
+  "chapter": "c1",
+  "voice": "elevenlabs_nQrhhugoT2bDFBfb4NDd",
+  "text": "The plan said every house should have room to grow vegetables. Mon-ash wanted each block big enough for a garden, and a horse.",
+  "subs": [
+   "The plan said every house should have room to grow vegetables.",
+   "Monash wanted each block big enough",
+   "for a garden, and a horse."
+  ]
+ },
+ {
+  "id": "a06",
+  "chapter": "c1",
+  "voice": "elevenlabs_nQrhhugoT2bDFBfb4NDd",
+  "text": "The name was thought to come from Aboriginal words meaning brown fire.",
+  "subs": [
+   "The name was thought to come from Aboriginal words",
+   "meaning “brown fire”."
+  ]
+ },
+ {
+  "id": "a07",
+  "chapter": "c1",
+  "voice": "elevenlabs_nQrhhugoT2bDFBfb4NDd",
+  "text": "On the twenty-fourth of June, nineteen twenty-four, electricity made from brown coal began to flow down the line to Melbourne. By then the town had two hundred houses and buildings.",
+  "subs": [
+   "On 24 June 1924, electricity made from brown coal",
+   "began to flow down the line to Melbourne.",
+   "By then the town had two hundred houses and buildings."
+  ]
+ },
+ {
+  "id": "a08",
+  "chapter": "c1",
+  "voice": "elevenlabs_nQrhhugoT2bDFBfb4NDd",
+  "text": "It was a garden town, on the English model. A town square. A wide avenue called the Broadway, with parks along it. And a green belt all the way round.",
+  "subs": [
+   "It was a garden town, on the English model.",
+   "A town square. A wide avenue called the Broadway,",
+   "with parks along it.",
+   "And a green belt all the way round."
+  ]
+ },
+ {
+  "id": "a09",
+  "chapter": "c1",
+  "voice": "elevenlabs_nQrhhugoT2bDFBfb4NDd",
+  "text": "The bricks and the orange roof tiles came from the town's own brickworks. The houses were built to a handful of designs, all with the same steep roofs and deep eaves.",
+  "subs": [
+   "The bricks and the orange roof tiles",
+   "came from the town's own brickworks.",
+   "The houses were built to a handful of designs,",
+   "all with the same steep roofs and deep eaves."
+  ]
+ },
+ {
+  "id": "a10",
+  "chapter": "c1",
+  "voice": "elevenlabs_nQrhhugoT2bDFBfb4NDd",
+  "text": "But by the nineteen-thirties, the Commission had found a problem. Its town was sitting on top of the coal seam it had come to burn.",
+  "subs": [
+   "But by the 1930s, the Commission had found a problem.",
+   "Its town was sitting on top of the coal seam",
+   "it had come to burn."
+  ]
+ },
+ {
+  "id": "a11",
+  "chapter": "c1",
+  "voice": "elevenlabs_nQrhhugoT2bDFBfb4NDd",
+  "text": "It kept building anyway. Between the nineteen-thirties and the nineteen-fifties, the town's population doubled.",
+  "subs": [
+   "It kept building anyway.",
+   "Between the 1930s and the 1950s,",
+   "the town's population doubled."
+  ]
+ },
+ {
+  "id": "b01",
+  "chapter": "c2",
+  "voice": "elevenlabs_nQrhhugoT2bDFBfb4NDd",
+  "text": "In Yallawn, the SEC was your employer, your landlord, and your council. There was no local government. You rented your house from the Commission.",
+  "subs": [
+   "In Yallourn, the SEC was your employer,",
+   "your landlord, and your council.",
+   "There was no local government.",
+   "You rented your house from the Commission."
+  ]
+ },
+ {
+  "id": "b02",
+  "chapter": "c2",
+  "voice": "elevenlabs_nQrhhugoT2bDFBfb4NDd",
+  "text": "Rents were low. The rules were strict. Commission staff kept an eye on front gardens and tidiness, and stepped in when they thought standards had slipped. For years, the SEC even chose the colour of the paint.",
+  "subs": [
+   "Rents were low. The rules were strict.",
+   "Commission staff kept an eye on front gardens and tidiness,",
+   "and stepped in when they thought standards had slipped.",
+   "For years, the SEC even chose the colour of the paint."
+  ]
+ },
+ {
+  "id": "b03",
+  "chapter": "c2",
+  "voice": "elevenlabs_nQrhhugoT2bDFBfb4NDd",
+  "text": "After the war, a town advisory council gave residents a say. Part of it was elected. Part of it was appointed.",
+  "subs": [
+   "After the war, a town advisory council gave residents a say.",
+   "Part of it was elected. Part of it was appointed."
+  ]
+ },
+ {
+  "id": "b04",
+  "chapter": "c2",
+  "voice": "elevenlabs_nQrhhugoT2bDFBfb4NDd",
+  "text": "Twenty-one Church Street was an attic house. A living room, a kitchen, a bedroom and a bathroom downstairs. Two bedrooms up the stairs. The toilet was out in the corner of the yard.",
+  "subs": [
+   "21 Church Street was an attic house.",
+   "A living room, a kitchen, a bedroom and a bathroom downstairs.",
+   "Two bedrooms up the stairs.",
+   "The toilet was out in the corner of the yard."
+  ]
+ },
+ {
+  "id": "b05",
+  "chapter": "c2",
+  "voice": "elevenlabs_nQrhhugoT2bDFBfb4NDd",
+  "text": "Joan Scott lived there from nineteen thirty-nine. Her father was a storeman with the SEC. At night, the family sat in the kitchen, round the briquette heater.",
+  "subs": [
+   "Joan Scott lived there from 1939.",
+   "Her father was a storeman with the SEC.",
+   "At night, the family sat in the kitchen,",
+   "round the briquette heater."
+  ]
+ },
+ {
+  "id": "b06",
+  "chapter": "c2",
+  "voice": "elevenlabs_nQrhhugoT2bDFBfb4NDd",
+  "text": "And over everything, the coal dust. On the washing, on the gardens, on the food. After the war, the SEC's maintenance men vacuumed it out of the roof spaces.",
+  "subs": [
+   "And over everything, the coal dust.",
+   "On the washing, on the gardens, on the food.",
+   "After the war, the SEC's maintenance men",
+   "vacuumed it out of the roof spaces."
+  ]
+ },
+ {
+  "id": "b07",
+  "chapter": "c2",
+  "voice": "elevenlabs_nQrhhugoT2bDFBfb4NDd",
+  "text": "But people remember the rest. Streets of trees that glowed in autumn. The picture theatre. The Ker-not Hall. And from nineteen fifty-nine, an Olympic swimming pool.",
+  "subs": [
+   "But people remember the rest.",
+   "Streets of trees that glowed in autumn.",
+   "The picture theatre. The Kernot Hall.",
+   "And from 1959, an Olympic swimming pool."
+  ]
+ },
+ {
+  "id": "b08",
+  "chapter": "c2",
+  "voice": "elevenlabs_XZaHzN3l87VsxLaaU01w",
+  "text": "Whenever Yallawn people were together, they talked Yallawn.",
+  "subs": [],
+  "card": {
+   "q": [
+    "“Whenever Yallourn people were together",
+    "they talked Yallourn.”"
+   ],
+   "who": "Meredith Fletcher",
+   "role": "HISTORIAN, AUTHOR OF DIGGING PEOPLE UP FOR COAL",
+   "src": "Latrobe Valley Express, 2017",
+   "voice": "HER WORDS, READ ALOUD"
+  }
+ },
+ {
+  "id": "b09",
+  "chapter": "c2",
+  "voice": "elevenlabs_nQrhhugoT2bDFBfb4NDd",
+  "text": "In nineteen fifty-four, the census counted five thousand, five hundred and eighty people. It was the most the town would ever have.",
+  "subs": [
+   "In 1954, the census counted 5,580 people.",
+   "It was the most the town would ever have."
+  ]
+ },
+ {
+  "id": "b10",
+  "chapter": "c2",
+  "voice": "elevenlabs_nQrhhugoT2bDFBfb4NDd",
+  "text": "That same year, the royal tour came to Yallawn.",
+  "subs": [
+   "That same year, the royal tour came to Yallourn."
+  ]
+ },
+ {
+  "id": "c01",
+  "chapter": "c3",
+  "voice": "elevenlabs_nQrhhugoT2bDFBfb4NDd",
+  "text": "In October nineteen sixty-one, the Commission made an announcement. The coal under Yallawn should be taken from about nineteen ninety-five. And giving up the town altogether should be considered.",
+  "subs": [
+   "In October 1961, the Commission made an announcement.",
+   "The coal under Yallourn should be taken",
+   "from about 1995.",
+   "And giving up the town altogether should be considered."
+  ]
+ },
+ {
+  "id": "c02",
+  "chapter": "c3",
+  "voice": "elevenlabs_nQrhhugoT2bDFBfb4NDd",
+  "text": "Five thousand and ten people lived in Yallawn that year.",
+  "subs": [
+   "5,010 people lived in Yallourn that year."
+  ]
+ },
+ {
+  "id": "c03",
+  "chapter": "c3",
+  "voice": "elevenlabs_nQrhhugoT2bDFBfb4NDd",
+  "text": "Patricia and James Dor-gan were living at twenty-one Church Street when the news came. James was a rigger.",
+  "subs": [
+   "Patricia and James Dorgan were living at 21 Church Street",
+   "when the news came. James was a rigger."
+  ]
+ },
+ {
+  "id": "c04",
+  "chapter": "c3",
+  "voice": "elevenlabs_nQrhhugoT2bDFBfb4NDd",
+  "text": "At the end of the nineteen-sixties, the warning was confirmed. And the date came closer. The houses would not wait for the nineteen-nineties. They would start to go in the nineteen-seventies.",
+  "subs": [
+   "At the end of the 1960s, the warning was confirmed.",
+   "And the date came closer.",
+   "The houses would not wait for the 1990s.",
+   "They would start to go in the 1970s."
+  ]
+ },
+ {
+  "id": "c05",
+  "chapter": "c3",
+  "voice": "elevenlabs_nQrhhugoT2bDFBfb4NDd",
+  "text": "The model town was now talked about as old, run-down and out of date. In one phrase, quoted in Meredith Fletcher's history of the town, it was unattractive to modern housewives.",
+  "subs": [
+   "The model town was now talked about",
+   "as old, run-down and out of date.",
+   "In one phrase, quoted in Meredith Fletcher's history of the town,",
+   "it was “unattractive to modern housewives”."
+  ]
+ },
+ {
+  "id": "c06",
+  "chapter": "c3",
+  "voice": "elevenlabs_nQrhhugoT2bDFBfb4NDd",
+  "text": "People fought back. There was even an attempted green ban, to stop the town being pulled down.",
+  "subs": [
+   "People fought back.",
+   "There was even an attempted green ban,",
+   "to stop the town being pulled down."
+  ]
+ },
+ {
+  "id": "c07",
+  "chapter": "c3",
+  "voice": "elevenlabs_nQrhhugoT2bDFBfb4NDd",
+  "text": "In nineteen seventy-four, the SEC made a film about the town. It called it Born to Die. And it let the people of Yallawn speak for themselves.",
+  "subs": [
+   "In 1974, the SEC made a film about the town.",
+   "It called it Born to Die.",
+   "And it let the people of Yallourn speak for themselves."
+  ]
+ },
+ {
+  "id": "c08",
+  "chapter": "c3",
+  "voice": "elevenlabs_AclSdf6Ra4BNbGqWCv3G",
+  "text": "It's not born to die. It's born to live, and it's living now.",
+  "subs": [],
+  "card": {
+   "q": [
+    "“It's not born to die it's born to live",
+    "and it's living now”"
+   ],
+   "who": "A Yallourn resident",
+   "role": "IN THE SEC FILM BORN TO DIE, 1974",
+   "src": "As quoted in Peter Read, Returning to Nothing (1996)",
+   "voice": "THEIR WORDS, READ ALOUD"
+  }
+ },
+ {
+  "id": "d01",
+  "chapter": "c4",
+  "voice": "elevenlabs_nQrhhugoT2bDFBfb4NDd",
+  "text": "In nineteen seventy-five, the removals began. Yallawn houses were sold cheaply, to be taken away.",
+  "subs": [
+   "In 1975, the removals began.",
+   "Yallourn houses were sold cheaply, to be taken away."
+  ]
+ },
+ {
+  "id": "d02",
+  "chapter": "c4",
+  "voice": "elevenlabs_nQrhhugoT2bDFBfb4NDd",
+  "text": "Chimneys came down. Roof tiles were stacked for the trip. If a house was too big for the road, it was cut into pieces.",
+  "subs": [
+   "Chimneys came down. Roof tiles were stacked for the trip.",
+   "If a house was too big for the road,",
+   "it was cut into pieces."
+  ]
+ },
+ {
+  "id": "d03",
+  "chapter": "c4",
+  "voice": "elevenlabs_nQrhhugoT2bDFBfb4NDd",
+  "text": "Many went just down the road, to Newborough. There the SEC set some up as examples, to show what a Yallawn house could become.",
+  "subs": [
+   "Many went just down the road, to Newborough.",
+   "There the SEC set some up as examples,",
+   "to show what a Yallourn house could become."
+  ]
+ },
+ {
+  "id": "d04",
+  "chapter": "c4",
+  "voice": "elevenlabs_nQrhhugoT2bDFBfb4NDd",
+  "text": "Others became holiday houses on the Gippsland Lakes, or houses on dairy farms.",
+  "subs": [
+   "Others became holiday houses on the Gippsland Lakes,",
+   "or houses on dairy farms."
+  ]
+ },
+ {
+  "id": "d05",
+  "chapter": "c4",
+  "voice": "elevenlabs_nQrhhugoT2bDFBfb4NDd",
+  "text": "In March nineteen seventy-six, the town held one last Back to Yallawn. Fewer than two thousand people were left.",
+  "subs": [
+   "In March 1976, the town held one last “Back to Yallourn”.",
+   "Fewer than two thousand people were left."
+  ]
+ },
+ {
+  "id": "d06",
+  "chapter": "c4",
+  "voice": "elevenlabs_nQrhhugoT2bDFBfb4NDd",
+  "text": "In nineteen seventy-seven, twenty-one Church Street found a buyer. He paid four thousand dollars for the house, and another four thousand to move it.",
+  "subs": [
+   "In 1977, 21 Church Street found a buyer.",
+   "He paid four thousand dollars for the house,",
+   "and another four thousand to move it."
+  ]
+ },
+ {
+  "id": "d07",
+  "chapter": "c4",
+  "voice": "elevenlabs_nQrhhugoT2bDFBfb4NDd",
+  "text": "He only wanted an attic house: the kind that said, Yal-lawn. The chimney came down, the tiles came off, and the house was cut into four. Two trucks took the ground floor to Toon-gabby, then came back for the top.",
+  "subs": [
+   "He only wanted an attic house: the kind that said Yallourn.",
+   "The chimney came down, the tiles came off,",
+   "and the house was cut into four.",
+   "Two trucks took the ground floor to Toongabbie,",
+   "then came back for the top."
+  ]
+ },
+ {
+  "id": "d08",
+  "chapter": "c4",
+  "voice": "elevenlabs_nQrhhugoT2bDFBfb4NDd",
+  "text": "It was set down on a one-acre block in Stringers Road. A Christmas present, for its new owner. And the coal dust came too.",
+  "subs": [
+   "It was set down on a one-acre block in Stringers Road.",
+   "A Christmas present, for its new owner.",
+   "And the coal dust came too."
+  ]
+ },
+ {
+  "id": "d09",
+  "chapter": "c4",
+  "voice": "elevenlabs_nQrhhugoT2bDFBfb4NDd",
+  "text": "In nineteen seventy-nine, the Lacey family's house left ten Boolah Crescent, where they had lived since nineteen forty-six. It went to seven Fairway Drive, Yallawn Heights.",
+  "subs": [
+   "In 1979, the Lacey family's house left 10 Boola Crescent,",
+   "where they had lived since 1946.",
+   "It went to 7 Fairway Drive, Yallourn Heights."
+  ]
+ },
+ {
+  "id": "d10",
+  "chapter": "c4",
+  "voice": "elevenlabs_QW1sSL71Pw5oHbFDen25",
+  "text": "It was the standard weatherboard, with tile roof design, and the SEC regulation all white plaster walls and ceiling.",
+  "subs": [],
+  "card": {
+   "q": [
+    "“It was the standard weatherboard with tile roof",
+    "design and the SEC regulation all white",
+    "plaster walls and ceiling.”"
+   ],
+   "who": "Veronica and Rod Barfoot",
+   "role": "DAUGHTER AND SON-IN-LAW OF SUE LACEY, ON 10 BOOLA CRESCENT",
+   "src": "Virtual Yallourn, 2021",
+   "voice": "THEIR WORDS, READ ALOUD"
+  }
+ },
+ {
+  "id": "d11",
+  "chapter": "c4",
+  "voice": "elevenlabs_nQrhhugoT2bDFBfb4NDd",
+  "text": "That same year, the machines started on the town's ground. The SEC called it the Township Field.",
+  "subs": [
+   "That same year, the machines started on the town's ground.",
+   "The SEC called it the Township Field."
+  ]
+ },
+ {
+  "id": "e01",
+  "chapter": "c5",
+  "voice": "elevenlabs_nQrhhugoT2bDFBfb4NDd",
+  "text": "A few things were saved. The bust of Sir John Mon-ash went to the art centre in Morwell. Arthur Boyd's church mural went to Morwell's Anglican church. The golf club and the bowls club moved to Newborough.",
+  "subs": [
+   "A few things were saved.",
+   "The bust of Sir John Monash went to the art centre in Morwell.",
+   "Arthur Boyd's church mural went to Morwell's Anglican church.",
+   "The golf club and the bowls club moved to Newborough."
+  ]
+ },
+ {
+  "id": "e02",
+  "chapter": "c5",
+  "voice": "elevenlabs_nQrhhugoT2bDFBfb4NDd",
+  "text": "By nineteen eighty-three, the town was gone.",
+  "subs": [
+   "By 1983, the town was gone."
+  ]
+ },
+ {
+  "id": "e03",
+  "chapter": "c5",
+  "voice": "elevenlabs_nQrhhugoT2bDFBfb4NDd",
+  "text": "In nineteen eighty-four, the last resident, an assistant chief engineer, moved out of the last house, to a new home in Yallawn Heights.",
+  "subs": [
+   "In 1984, the last resident, an assistant chief engineer,",
+   "moved out of the last house,",
+   "to a new home in Yallourn Heights."
+  ]
+ },
+ {
+  "id": "e04",
+  "chapter": "c5",
+  "voice": "elevenlabs_nQrhhugoT2bDFBfb4NDd",
+  "text": "Next to where the town had been stood the new Yallawn Double-You power station. The coal from under the town would feed it.",
+  "subs": [
+   "Next to where the town had been",
+   "stood the new Yallourn W power station.",
+   "The coal from under the town would feed it."
+  ]
+ },
+ {
+  "id": "e05",
+  "chapter": "c5",
+  "voice": "elevenlabs_nQrhhugoT2bDFBfb4NDd",
+  "text": "The Township Field was dug for eighteen years. It stopped producing coal in nineteen ninety-seven.",
+  "subs": [
+   "The Township Field was dug for eighteen years.",
+   "It stopped producing coal in 1997."
+  ]
+ },
+ {
+  "id": "f01",
+  "chapter": "c6",
+  "voice": "elevenlabs_nQrhhugoT2bDFBfb4NDd",
+  "text": "But the houses didn't disappear. They're in Newborough, Yallawn Heights and Yallawn North. In Mo-ee, Morwell and Truh-ral-gun. On farms, and by the lakes.",
+  "subs": [
+   "But the houses didn't disappear.",
+   "They're in Newborough, Yallourn Heights and Yallourn North.",
+   "In Moe, Morwell and Traralgon.",
+   "On farms, and by the lakes."
+  ]
+ },
+ {
+  "id": "f02",
+  "chapter": "c6",
+  "voice": "elevenlabs_nQrhhugoT2bDFBfb4NDd",
+  "text": "Most were reclad. Most kept their orange Yallawn tile roofs.",
+  "subs": [
+   "Most were reclad.",
+   "Most kept their orange Yallourn tile roofs."
+  ]
+ },
+ {
+  "id": "f03",
+  "chapter": "c6",
+  "voice": "elevenlabs_nQrhhugoT2bDFBfb4NDd",
+  "text": "One stands at Old Gips-town, the heritage park in Mo-ee.",
+  "subs": [
+   "One stands at Old Gippstown, the heritage park in Moe."
+  ]
+ },
+ {
+  "id": "f04",
+  "chapter": "c6",
+  "voice": "elevenlabs_nQrhhugoT2bDFBfb4NDd",
+  "text": "And twenty-one Church Street is on Stringers Road, Toon-gabby. The Yallawn tiles are back on the roof. The same windows and the same front door face the street. It used to face south. Now it faces west, and the afternoon sun floods the living room.",
+  "subs": [
+   "And 21 Church Street is on Stringers Road, Toongabbie.",
+   "The Yallourn tiles are back on the roof.",
+   "The same windows and the same front door face the street.",
+   "It used to face south. Now it faces west,",
+   "and the afternoon sun floods the living room."
+  ]
+ },
+ {
+  "id": "f05",
+  "chapter": "c6",
+  "voice": "elevenlabs_nQrhhugoT2bDFBfb4NDd",
+  "text": "For more than forty years, the people of Yallawn have held a reunion.",
+  "subs": [
+   "For more than forty years,",
+   "the people of Yallourn have held a reunion."
+  ]
+ },
+ {
+  "id": "f06",
+  "chapter": "c6",
+  "voice": "elevenlabs_5oOUpLU3e4Q55YyHGbk0",
+  "text": "There will be a strong connection to Yallun until the last person has gone.",
+  "subs": [],
+  "card": {
+   "q": [
+    "“There will be a strong connection to Yallourn",
+    "until the last person has gone.”"
+   ],
+   "who": "Julie George",
+   "role": "FORMER RESIDENT, SECRETARY OF THE YALLOURN ASSOCIATION",
+   "src": "Latrobe Valley Express, 2017",
+   "voice": "HER WORDS, READ ALOUD"
+  }
+ },
+ {
+  "id": "f07",
+  "chapter": "c6",
+  "voice": "elevenlabs_nQrhhugoT2bDFBfb4NDd",
+  "text": "The power station that burned their town's coal, Yallawn Double-You, still makes about a fifth of Victoria's electricity.",
+  "subs": [
+   "The power station that burned their town's coal, Yallourn W,",
+   "still makes about a fifth of Victoria's electricity."
+  ]
+ },
+ {
+  "id": "f08",
+  "chapter": "c6",
+  "voice": "elevenlabs_nQrhhugoT2bDFBfb4NDd",
+  "text": "In twenty twenty-one, its owner, EnergyAustralia, said it would close in mid twenty twenty-eight. Four years early.",
+  "subs": [
+   "In 2021, its owner, EnergyAustralia,",
+   "said it would close in mid-2028.",
+   "Four years early."
+  ]
+ },
+ {
+  "id": "f09",
+  "chapter": "c6",
+  "voice": "elevenlabs_nQrhhugoT2bDFBfb4NDd",
+  "text": "When the digging stops, the plan is to fill the mine with water, and turn it into a lake.",
+  "subs": [
+   "When the digging stops, the plan is to fill the mine with water,",
+   "and turn it into a lake."
+  ]
+ },
+ {
+  "id": "z01",
+  "chapter": "close",
+  "voice": "elevenlabs_nQrhhugoT2bDFBfb4NDd",
+  "text": "So the town where Yallawn stood will be under a lake. And its houses are all over Gippsland.",
+  "subs": [
+   "So the town where Yallourn stood will be under a lake.",
+   "And its houses are all over Gippsland."
+  ]
+ },
+ {
+  "id": "z02",
+  "chapter": "close",
+  "voice": "elevenlabs_nQrhhugoT2bDFBfb4NDd",
+  "text": "Do you live in a Yallawn house? Tell us the street it came from, and where it stands now, in the comments.",
+  "subs": [
+   "Do you live in a Yallourn house?",
+   "Tell us the street it came from, and where it stands now,",
+   "in the comments."
+  ]
+ },
+ {
+  "id": "z03",
+  "chapter": "close",
+  "voice": "elevenlabs_nQrhhugoT2bDFBfb4NDd",
+  "text": "Next time on Works Town: Whyalla.",
+  "subs": [
+   "Next time on Works Town: Whyalla."
+  ]
+ }
+]

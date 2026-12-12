@@ -1,0 +1,61 @@
+{
+ "1": {
+  "segs": [
+   [
+    0.0,
+    30.08,
+    null
+   ]
+  ],
+  "title": "THE LAST ENGINES.",
+  "hl": "ENGINES.",
+  "sub": "Ford Geelong · 26 September 2016",
+  "lines": [
+   [
+    "THE LAST",
+    "EEE7D8"
+   ],
+   [
+    "ENGINES.",
+    "E3B653"
+   ]
+  ]
+ },
+ "2": {
+  "segs": [
+   [
+    190.033,
+    195.853,
+    "hook"
+   ],
+   [
+    198.933,
+    266.242,
+    null
+   ],
+   [
+    671.125,
+    682.225,
+    null
+   ]
+  ],
+  "title": "SHE ASKED FOR IT.",
+  "hl": "ASKED",
+  "sub": "Ford Geelong · 1932",
+  "hook": "In 1932, a farmer's wife wrote one letter to Ford.",
+  "lines": [
+   [
+    "SHE",
+    "EEE7D8"
+   ],
+   [
+    "ASKED",
+    "E3B653"
+   ],
+   [
+    "FOR IT.",
+    "EEE7D8"
+   ]
+  ]
+ }
+}
