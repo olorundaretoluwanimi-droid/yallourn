@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
     inputs:
       start: { description: 'Start second', default: '0' }
-      end: { description: 'End second (710.0 = whole film)', default: '710.0' }
+      end: { description: 'End second (639.0 = whole film)', default: '639.0' }
       parts: { description: 'Parallel render jobs (max 20 on free plans)', default: '20' }
       fps: { description: 'Frames per second', default: '30' }
 

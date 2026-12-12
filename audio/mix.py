@@ -76,14 +76,14 @@ for k, (name, b0, b1) in enumerate(SP):
             for j, p in enumerate([low(bb)[:-1] + '3'] + cc): E(t + j * BEAT * .5, 'harp', p, BEAT * 2.5, .26, .2, .08, f)
             E(t, 'violas', cc[1], BAR + .3, .2, -.2, .05, f, attack=1.0); E(t, 'cellos', low(bb), BAR + .3, .2, -.25, .055, f, attack=1.0)
         elif name == 'c3':   # the notice: a low drone, sparse piano
-            E(t, 'contrabass', 'D2', BAR + .3, .26, 0, .08, f, attack=1.4); E(t, 'cellos', 'A2', BAR + .3, .2, -.2, .06, f, attack=1.4)
-            if i % 2 == 0: E(t + BEAT, 'piano', cc[2], BEAT * 3, .16, .15, .05, f)
+            E(t, 'contrabass', 'D2', BAR + .3, .3, 0, .14, f, attack=1.4); E(t, 'cellos', 'A2', BAR + .3, .26, -.2, .11, f, attack=1.4); E(t, 'violas', cc[1], BAR + .3, .18, .2, .05, f, attack=1.6)
+            if i % 2 == 0: E(t + BEAT, 'piano', cc[2], BEAT * 3, .2, .15, .08, f)
         elif name == 'c4':   # the houses leave: a moving piano pulse
             for j in range(8): E(t + j * BEAT / 2, 'piano', cc[j % 3], BEAT * .4, .16, .15, .042, f)
             E(t, 'cellos', low(bb), BAR + .3, .24, -.2, .07, f, attack=.8)
         elif name == 'c5':   # the last house: solo piano
-            E(t, 'piano', low(bb)[:-1] + '2', BAR * 1.2, .22, 0, .08, f)
-            if i % 2 == 0: E(t + 2 * BEAT, 'piano', cc[2], BEAT * 2.5, .18, .15, .06, f)
+            E(t, 'piano', low(bb)[:-1] + '2', BAR * 1.2, .26, 0, .12, f); E(t, 'cellos', low(bb), BAR + .3, .18, -.2, .05, f, attack=1.4)
+            E(t + 2 * BEAT, 'piano', cc[2], BEAT * 2.5, .2, .15, .08, f)
     # each colour's tune on the card downbeat (the card has no voice), once more later in long chapters
     if name == 'c1': tune(b0, 'flute', v=.4, g=.12); tune(b0 + 12, 'piano', v=.32, g=.1)
     elif name == 'c2': tune(b0, 'clarinet', v=.4, g=.12); tune(b0 + 12, 'flute', v=.34, g=.09)
@@ -98,7 +98,7 @@ mus = S.render(ev, dur=DUR, master=False)[:N]
 if len(mus) < N: mus = np.pad(mus, ((0, N - len(mus)), (0, 0)))
 mus = S.room(mus, size=.65, mix=.24)
 _e = np.sqrt(uniform_filter1d((mus ** 2).mean(1), int(2.0 * SR)) + 1e-12); _on = _e > np.percentile(_e, 20) * 1.5
-_g = np.where(_on, np.clip(np.median(_e[_on]) / _e, 10 ** (-4 / 20), 10 ** (3 / 20)), 1.0); mus *= uniform_filter1d(_g, int(1.5 * SR))[:, None]
+_g = np.where(_on, np.clip(np.median(_e[_on]) / _e, 10 ** (-4 / 20), 10 ** (6 / 20)), 1.0); mus *= uniform_filter1d(_g, int(1.5 * SR))[:, None]
 i0, i1 = int((title['t0'] - .6) * SR), int((title['t0'] + 8.0) * SR); ff = int(.6 * SR)   # under the ident the ident is the only music: a short fade, never a cut
 mus[i0:i0 + ff] *= np.linspace(1, 0, ff)[:, None]; mus[i0 + ff:i1] = 0
 # ── sound marks and foley ──

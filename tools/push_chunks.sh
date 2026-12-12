@@ -5,6 +5,6 @@ push() { for i in 1 2 3 4 5 6; do git push -q origin main && return 0; sleep 15;
 batch=0; n=0
 for f in $(cat research/used.txt); do
   git add -f "$f"; s=$(du -sb "$f" | cut -f1); batch=$((batch + s))
-  if [ $batch -gt 20000000 ]; then n=$((n+1)); { git commit -qm "assets b$n" || true; } && push || exit 1; echo "pushed b$n"; batch=0; fi
+  if [ $batch -gt 14000000 ]; then n=$((n+1)); { git commit -qm "assets b$n" || true; } && push || exit 1; echo "pushed b$n"; batch=0; fi
 done
-git commit -qm "assets and soundtrack" ; push && echo "pushed final"
+git commit -qm "assets (last batch)" ; push && echo "pushed final"
