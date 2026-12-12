@@ -3,7 +3,7 @@
 Works Town Ep. 4, Yallourn: cold open (the attic house drawn, stripped, cut in four, trucked away; still standing; the hole; Yallourn W);
 the Works Town title ("This is Works Town." starts 1.2 s into the clip, as the tag lands); then six chapters.
 Chapter cards are SILENT: each holds CARD_HOLD s on its own (music only), then the chapter's first line starts on its own shot.
-Quote cards are read aloud by a second voice: the card comes up, the words start VQ_LEAD s later, the card holds a little after.
+Quote cards: the card comes up and the narrator reads the words with who said them, VQ_LEAD s later; the card holds a little after.
 Shot values: a dict (one scene for the line), or cont(...) to keep the previous scene and add items/keys. 'at': seconds after the line starts, or a negative fraction of it."""
 import json, os, copy
 D = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -52,11 +52,11 @@ WALL = lambda photos, tag, **k: dict(type='wall', tag=tag, photos=photos, cam=[[
 ph = lambda img, x, y, w, h, r, at, cap, **k: dict(img=img, x=x, y=y, w=w, h=h, r=r, at=at, cap=cap, **k)
 S = {
  # ── cold open ──
- 'h01': HOUSE(keys=dict(draw=0)), 'h02': cont(), 'h03': HOUSE(keys=dict(stand=0), items=[ST('STILL STANDING', at=.2, x=1500, y=200, s=58)]),
+ 'h01': H('s_ie1342058', 'Yallourn houses, corner of Southway and The Angles · 21 May 1925', z=[1.0, 1.12]),
+ 'h02': HOUSE(keys=dict(draw=0)), 'h03': HOUSE(keys=dict(stand=0), items=[ST('STILL STANDING', at=.2, x=1500, y=200, s=58)]),
  'h04': H('s_ie1442638', 'The brown coal mine and the township, from the air · 1934', z=[1.0, 1.12]),
  'h05': H('c_edmonds', 'Yallourn W power station · photo 2012', z=[1.0, 1.08], grade='m', items=[ST('CLOSING MID-2028', at=-.6, x=1480, y=200, s=56)]),
- 'h06': H('c_aerial48', 'Yallourn · about 1948', z=[1.04, 1.14], grade='m', items=[I('drop', text='YALLOURN', x=960, y=560, s=150, al='center', ls=14, at=.1),
-        I('txt', text='SAID “YAL-awn”', x=960, y=640, s=30, f='Mono', al='center', at=.8)]),
+ 'h06': H('c_aerial48', 'Yallourn · about 1948', z=[1.04, 1.14], grade='m', items=[I('drop', text='YALLOURN', x=960, y=560, s=150, al='center', ls=14, at=.1)]),
  # ── 1 ──
  'a01': dict(type='map', view='wide', mode='place', country=.05, on=-.7),
  'a02': dict(type='seam', mode='seam', lab=.2, img='s_ie1442452', tag=T['s_ie1442452']),
@@ -118,7 +118,7 @@ S = {
  'z01': cont(), 'z02': H('c_gippsa', 'A Yallourn house at Old Gippstown, Moe · photo 2016', z=[1.0, 1.08], grade='m'),
  'z03': H('c_edmonds', 'Yallourn W power station · photo 2012', z=[1.04, 1.12], grade='m'),
 }
-KEYS = {'h02': [('strip', .05), ('cut', -.42), ('trucks', -.62)], 'd02': [('cut', -.55)], 'd07': [('cut', -.35), ('trucks', -.62)]}
+KEYS = {'h02': [('strip', 1.7), ('cut', -.45), ('trucks', -.64)], 'd02': [('cut', -.55)], 'd07': [('cut', -.35), ('trucks', -.62)]}
 # ── timeline ──
 scenes, subs, voice, cues = [], [], [], []
 def add(sc, t0): sc = dict(sc); sc['t0'] = round(t0, 3); scenes.append(sc); return sc
@@ -132,7 +132,7 @@ for l in L:
         t += CARD_HOLD
     prev_ch = ch
     if l.get('card'):   # a quote card, read aloud
-        c = l['card']; sc = add(dict(type='vcard', q=c['q'], who=c['who'], role=c['role'], src=c['src'], voice=c['voice'], img=VCARD_IMG.get(lid), va=VQ_LEAD, vd=d, line=lid), t)
+        c = l['card']; sc = add(dict(type='vcard', q=c['q'], who=c['who'], role=c['role'], src=c['src'], img=VCARD_IMG.get(lid), va=VQ_LEAD, vd=d, line=lid), t)
         cues.append(dict(k='paper', t=round(t, 3))); voice.append(dict(id=lid, t=round(t + VQ_LEAD, 3), d=d, q=1)); t += VQ_LEAD + d + VQ_TAIL; continue
     vt = t
     if lid == 'h07':   # "This is Works Town." — the title clip starts TAG_IN s before the line, so the words land as the tag catches
@@ -162,13 +162,11 @@ CREDITS = ['They Dug Up This Australian Town for the Coal Under It',
            'PHOTOGRAPHS · STATE LIBRARY VICTORIA (OUT OF COPYRIGHT) · SEC, THREE DECADES (1949, PUBLIC DOMAIN)',
            'JOEL200716 · MALCOLM PATERSON, CSIRO · MARCUS WONG · MICHAELDISTEL · STEPHEN EDMONDS · MATTINBGN · OLD GIPPSTOWN',
            '(CC BY / CC BY-SA / CC0 / PUBLIC DOMAIN — FULL LIST IN THE DESCRIPTION)',
-           'MAPS · NATURAL EARTH (PUBLIC DOMAIN) · DRAWINGS AND DIAGRAMS: OURS, ILLUSTRATIVE',
+           'MAPS · NATURAL EARTH (PUBLIC DOMAIN) · DRAWINGS AND DIAGRAMS: ILLUSTRATIVE',
            'SOURCES · VICTORIAN PLACES · VIRTUAL YALLOURN · PUBLIC RECORD OFFICE VICTORIA · LATROBE VALLEY EXPRESS',
            'MEREDITH FLETCHER, DIGGING PEOPLE UP FOR COAL (2002) · PETER READ, RETURNING TO NOTHING (1996) · ENERGYAUSTRALIA',
-           'QUOTED WORDS READ ALOUD BY VOICE ACTORS',
            'WE ACKNOWLEDGE THE BRAIAKAULUNG PEOPLE OF THE GUNAIKURNAI NATION, TRADITIONAL OWNERS OF THE COUNTRY IN THIS FILM,',
-           'AND PAY OUR RESPECTS TO THEIR ELDERS, PAST AND PRESENT.',
-           'MUSIC · ORIGINAL SCORE']
+           'AND PAY OUR RESPECTS TO THEIR ELDERS, PAST AND PRESENT.']
 film = dict(need=[], dur=DURT, scenes=scenes, subs=subs, voice=voice, credits=CREDITS)
 json.dump(film, open(os.path.join(D, 'film.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
 for s in scenes:

@@ -3,7 +3,7 @@
 The thread is one house, 21 Church Street (built 1930, moved 1977, still standing): cold open, middle, end.
 Chapter cards are SILENT (no spoken chapter line): build_film.py gives each card its own hold.
 Output: audio/lines.json and script.md. Entry: id, chapter, spoken text (numbers as words; names respelt for the voice by SAY), caption lines.
-Quote cards (Q) carry real people's exact published words, READ ALOUD by a second Australian voice (not the narrator); the card names the speaker."""
+Quote cards (Q) carry real people's exact published words; the narrator reads them, saying who said them."""
 import json, os
 D = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 V = 'elevenlabs_nQrhhugoT2bDFBfb4NDd'   # the Works Town narrator (Australian)
@@ -13,11 +13,11 @@ VQ = {'fletcher': 'elevenlabs_XZaHzN3l87VsxLaaU01w',   # Bronwyn, warm Australia
       'george': 'elevenlabs_5oOUpLU3e4Q55YyHGbk0'}     # Julie, warm and casual Australian
 C, CARDS = [], {}
 def L(ch, i, spoken, *subs): C.append((ch, i, spoken, list(subs), V))
-def Q(ch, i, who_v, spoken, **card): C.append((ch, i, spoken, [], VQ[who_v])); CARDS[i] = card
+def Q(ch, i, who_v, spoken, **card): C.append((ch, i, spoken, [], V)); CARDS[i] = card   # the narrator reads the quote, saying who said it
 
 # ── cold open: the house that drove away ──
-L('hook', 'h01', "This house was built in nineteen thirty, at twenty-one Church Street. For forty-seven years, the families who lived in it worked in the coal mine and the power station.",
-  "This house was built in 1930, at 21 Church Street.", "For forty-seven years, the families who lived in it", "worked in the coal mine and the power station.")
+L('hook', 'h01', "In nineteen thirty, a house was built at twenty-one Church Street, Yallourn. For forty-seven years, the families who lived in it worked in the coal mine and the power station.",
+  "In 1930, a house was built at 21 Church Street, Yallourn.", "For forty-seven years, the families who lived in it", "worked in the coal mine and the power station.")
 L('hook', 'h02', "In nineteen seventy-seven, its roof tiles came off. It was cut into four pieces, loaded onto trucks, and driven sixty kilometres east.",
   "In 1977, its roof tiles came off.", "It was cut into four pieces, loaded onto trucks,", "and driven sixty kilometres east.")
 L('hook', 'h03', "It's still standing. Church Street isn't.", "It's still standing. Church Street isn't.")
@@ -67,8 +67,8 @@ L('c2', 'b06', "And over everything, the coal dust. On the washing, on the garde
   "And over everything, the coal dust.", "On the washing, on the gardens, on the food.", "After the war, the SEC's maintenance men", "vacuumed it out of the roof spaces.")
 L('c2', 'b07', "But people remember the rest. Streets of trees that glowed in autumn. The picture theatre. The Kernot Hall. And from nineteen fifty-nine, an Olympic swimming pool.",
   "But people remember the rest.", "Streets of trees that glowed in autumn.", "The picture theatre. The Kernot Hall.", "And from 1959, an Olympic swimming pool.")
-Q('c2', 'b08', 'fletcher', "Whenever Yallourn people were together, they talked Yallourn.",
-  q=['“Whenever Yallourn people were together', 'they talked Yallourn.”'], who='Meredith Fletcher', role='HISTORIAN, AUTHOR OF DIGGING PEOPLE UP FOR COAL', src='Latrobe Valley Express, 2017', voice='HER WORDS, READ ALOUD')
+Q('c2', 'b08', 'fletcher', "As the historian Meredith Fletcher put it: whenever Yallourn people were together, they talked Yallourn.",
+  q=['“Whenever Yallourn people were together', 'they talked Yallourn.”'], who='Meredith Fletcher', role='HISTORIAN, AUTHOR OF DIGGING PEOPLE UP FOR COAL', src='Latrobe Valley Express, 2017')
 L('c2', 'b09', "In nineteen fifty-four, the census counted five thousand, five hundred and eighty people. It was the most the town would ever have.",
   "In 1954, the census counted 5,580 people.", "It was the most the town would ever have.")
 L('c2', 'b10', "That same year, the royal tour came to Yallourn.", "That same year, the royal tour came to Yallourn.")
@@ -87,8 +87,8 @@ L('c3', 'c06', "People fought back. There was even an attempted green ban, to st
   "People fought back.", "There was even an attempted green ban,", "to stop the town being pulled down.")
 L('c3', 'c07', "In nineteen seventy-four, the SEC made a film about the town. It called it Born to Die. And it let the people of Yallourn speak for themselves.",
   "In 1974, the SEC made a film about the town.", "It called it Born to Die.", "And it let the people of Yallourn speak for themselves.")
-Q('c3', 'c08', 'resident', "It's not born to die. It's born to live, and it's living now.",
-  q=['“It\'s not born to die it\'s born to live', 'and it\'s living now”'], who='A Yallourn resident', role='IN THE SEC FILM BORN TO DIE, 1974', src='As quoted in Peter Read, Returning to Nothing (1996)', voice='THEIR WORDS, READ ALOUD')
+Q('c3', 'c08', 'resident', "In the film, one resident said: it's not born to die. It's born to live, and it's living now.",
+  q=['“It\'s not born to die it\'s born to live', 'and it\'s living now”'], who='A Yallourn resident', role='IN THE SEC FILM BORN TO DIE, 1974', src='As quoted in Peter Read, Returning to Nothing (1996)')
 
 # ── 4 · The houses leave · 1975 ──
 L('c4', 'd01', "In nineteen seventy-five, the removals began. Yallourn houses were sold cheaply, to be taken away.",
@@ -109,8 +109,8 @@ L('c4', 'd08', "It was set down on a one-acre block in Stringers Road. A Christm
   "It was set down on a one-acre block in Stringers Road.", "A Christmas present, for its new owner.", "And the coal dust came too.")
 L('c4', 'd09', "In nineteen seventy-nine, the Lacey family's house left ten Boola Crescent, where they had lived since nineteen forty-six. It went to seven Fairway Drive, Yallourn Heights.",
   "In 1979, the Lacey family's house left 10 Boola Crescent,", "where they had lived since 1946.", "It went to 7 Fairway Drive, Yallourn Heights.")
-Q('c4', 'd10', 'barfoot', "It was the standard weatherboard, with tile roof design, and the SEC regulation all white plaster walls and ceiling.",
-  q=['“It was the standard weatherboard with tile roof', 'design and the SEC regulation all white', 'plaster walls and ceiling.”'], who='Veronica and Rod Barfoot', role='DAUGHTER AND SON-IN-LAW OF SUE LACEY, ON 10 BOOLA CRESCENT', src='Virtual Yallourn, 2021', voice='THEIR WORDS, READ ALOUD')
+Q('c4', 'd10', 'barfoot', "Their daughter and son-in-law remember it like this: it was the standard weatherboard, with tile roof design, and the SEC regulation all white plaster walls and ceiling.",
+  q=['“It was the standard weatherboard with tile roof', 'design and the SEC regulation all white', 'plaster walls and ceiling.”'], who='Veronica and Rod Barfoot', role='DAUGHTER AND SON-IN-LAW OF SUE LACEY, ON 10 BOOLA CRESCENT', src='Virtual Yallourn, 2021')
 L('c4', 'd11', "That same year, the machines started on the town's ground. The SEC called it the Township Field.",
   "That same year, the machines started on the town's ground.", "The SEC called it the Township Field.")
 
@@ -133,8 +133,8 @@ L('c6', 'f03', "One stands at Old Gippstown, the heritage park in Moe.", "One st
 L('c6', 'f04', "And twenty-one Church Street is on Stringers Road, Toongabbie. The Yallourn tiles are back on the roof. The same windows and the same front door face the street. It used to face south. Now it faces west, and the afternoon sun floods the living room.",
   "And 21 Church Street is on Stringers Road, Toongabbie.", "The Yallourn tiles are back on the roof.", "The same windows and the same front door face the street.", "It used to face south. Now it faces west,", "and the afternoon sun floods the living room.")
 L('c6', 'f05', "For more than forty years, the people of Yallourn have held a reunion.", "For more than forty years,", "the people of Yallourn have held a reunion.")
-Q('c6', 'f06', 'george', "There will be a strong connection to Yallourn until the last person has gone.",
-  q=['“There will be a strong connection to Yallourn', 'until the last person has gone.”'], who='Julie George', role='FORMER RESIDENT, SECRETARY OF THE YALLOURN ASSOCIATION', src='Latrobe Valley Express, 2017', voice='HER WORDS, READ ALOUD')
+Q('c6', 'f06', 'george', "Julie George, a former resident, said: there will be a strong connection to Yallourn until the last person has gone.",
+  q=['“There will be a strong connection to Yallourn', 'until the last person has gone.”'], who='Julie George', role='FORMER RESIDENT, SECRETARY OF THE YALLOURN ASSOCIATION', src='Latrobe Valley Express, 2017')
 L('c6', 'f07', "The power station that burned their town's coal, Yallourn W, still makes about a fifth of Victoria's electricity.",
   "The power station that burned their town's coal, Yallourn W,", "still makes about a fifth of Victoria's electricity.")
 L('c6', 'f08', "In twenty twenty-one, its owner, EnergyAustralia, said it would close in mid twenty twenty-eight. Four years early.",
@@ -154,7 +154,7 @@ SAY = {'Yallourn W': 'Yallawn Double-You', 'Yallourn': 'Yallawn', 'Braiakaulung'
        'Latrobe': 'La-trobe', 'Traralgon': 'Truh-ral-gun', 'Toongabbie': 'Toon-gabby', 'Moe,': 'Mo-ee,', 'in Moe': 'in Mo-ee',
        'Kernot': 'Ker-not', 'Boola': 'Boolah', 'Monash': 'Mon-ash', 'Gippstown': 'Gips-town', 'Dorgan': 'Dor-gan'}
 # per-line fixes found in the listen-check (whisper heard "Yellen" in d07 and "Yarlorn" in f06's voice)
-SAY_LINE = {'d07': [('said Yallawn.', 'said, Yal-lawn.')], 'f06': [('Yallawn', 'Yallun')]}
+SAY_LINE = {'d07': [('said Yallawn.', 'said, Yal-lawn.')]}
 def say(s, i=None):
     for a, b in SAY.items(): s = s.replace(a, b)
     for a, b in SAY_LINE.get(i, []): s = s.replace(a, b)

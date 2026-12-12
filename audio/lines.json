@@ -3,9 +3,9 @@
   "id": "h01",
   "chapter": "hook",
   "voice": "elevenlabs_nQrhhugoT2bDFBfb4NDd",
-  "text": "This house was built in nineteen thirty, at twenty-one Church Street. For forty-seven years, the families who lived in it worked in the coal mine and the power station.",
+  "text": "In nineteen thirty, a house was built at twenty-one Church Street, Yallawn. For forty-seven years, the families who lived in it worked in the coal mine and the power station.",
   "subs": [
-   "This house was built in 1930, at 21 Church Street.",
+   "In 1930, a house was built at 21 Church Street, Yallourn.",
    "For forty-seven years, the families who lived in it",
    "worked in the coal mine and the power station."
   ]
@@ -277,8 +277,8 @@
  {
   "id": "b08",
   "chapter": "c2",
-  "voice": "elevenlabs_XZaHzN3l87VsxLaaU01w",
-  "text": "Whenever Yallawn people were together, they talked Yallawn.",
+  "voice": "elevenlabs_nQrhhugoT2bDFBfb4NDd",
+  "text": "As the historian Meredith Fletcher put it: whenever Yallawn people were together, they talked Yallawn.",
   "subs": [],
   "card": {
    "q": [
@@ -287,8 +287,7 @@
    ],
    "who": "Meredith Fletcher",
    "role": "HISTORIAN, AUTHOR OF DIGGING PEOPLE UP FOR COAL",
-   "src": "Latrobe Valley Express, 2017",
-   "voice": "HER WORDS, READ ALOUD"
+   "src": "Latrobe Valley Express, 2017"
   }
  },
  {
@@ -390,8 +389,8 @@
  {
   "id": "c08",
   "chapter": "c3",
-  "voice": "elevenlabs_AclSdf6Ra4BNbGqWCv3G",
-  "text": "It's not born to die. It's born to live, and it's living now.",
+  "voice": "elevenlabs_nQrhhugoT2bDFBfb4NDd",
+  "text": "In the film, one resident said: it's not born to die. It's born to live, and it's living now.",
   "subs": [],
   "card": {
    "q": [
@@ -400,8 +399,7 @@
    ],
    "who": "A Yallourn resident",
    "role": "IN THE SEC FILM BORN TO DIE, 1974",
-   "src": "As quoted in Peter Read, Returning to Nothing (1996)",
-   "voice": "THEIR WORDS, READ ALOUD"
+   "src": "As quoted in Peter Read, Returning to Nothing (1996)"
   }
  },
  {
@@ -505,8 +503,8 @@
  {
   "id": "d10",
   "chapter": "c4",
-  "voice": "elevenlabs_QW1sSL71Pw5oHbFDen25",
-  "text": "It was the standard weatherboard, with tile roof design, and the SEC regulation all white plaster walls and ceiling.",
+  "voice": "elevenlabs_nQrhhugoT2bDFBfb4NDd",
+  "text": "Their daughter and son-in-law remember it like this: it was the standard weatherboard, with tile roof design, and the SEC regulation all white plaster walls and ceiling.",
   "subs": [],
   "card": {
    "q": [
@@ -516,8 +514,7 @@
    ],
    "who": "Veronica and Rod Barfoot",
    "role": "DAUGHTER AND SON-IN-LAW OF SUE LACEY, ON 10 BOOLA CRESCENT",
-   "src": "Virtual Yallourn, 2021",
-   "voice": "THEIR WORDS, READ ALOUD"
+   "src": "Virtual Yallourn, 2021"
   }
  },
  {
@@ -640,8 +637,8 @@
  {
   "id": "f06",
   "chapter": "c6",
-  "voice": "elevenlabs_5oOUpLU3e4Q55YyHGbk0",
-  "text": "There will be a strong connection to Yallun until the last person has gone.",
+  "voice": "elevenlabs_nQrhhugoT2bDFBfb4NDd",
+  "text": "Julie George, a former resident, said: there will be a strong connection to Yallawn until the last person has gone.",
   "subs": [],
   "card": {
    "q": [
@@ -650,8 +647,7 @@
    ],
    "who": "Julie George",
    "role": "FORMER RESIDENT, SECRETARY OF THE YALLOURN ASSOCIATION",
-   "src": "Latrobe Valley Express, 2017",
-   "voice": "HER WORDS, READ ALOUD"
+   "src": "Latrobe Valley Express, 2017"
   }
  },
  {

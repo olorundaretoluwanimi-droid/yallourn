@@ -6,7 +6,7 @@ Works Town, Episode 4 (Yallourn). Follows the Episode 4 plan: follow the houses.
 ## Cold open · The house that drove away
 
 
-**h01** This house was built in 1930, at 21 Church Street. For forty-seven years, the families who lived in it worked in the coal mine and the power station.
+**h01** In 1930, a house was built at 21 Church Street, Yallourn. For forty-seven years, the families who lived in it worked in the coal mine and the power station.
 **h02** In 1977, its roof tiles came off. It was cut into four pieces, loaded onto trucks, and driven sixty kilometres east.
 **h03** It's still standing. Church Street isn't.
 **h04** Neither is the rest of the town. The ground it stood on was dug out, for the coal underneath.

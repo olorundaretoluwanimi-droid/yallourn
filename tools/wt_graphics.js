@@ -85,7 +85,7 @@ function sHouse(t, s) {   // the elevation; phases by key times (scene-relative 
     x.save(); x.translate(cx, gy); x.scale(sc, sc); x.strokeStyle = C.cream; x.lineWidth = 3; const Lp = 3600; x.setLineDash([Lp * drawK, Lp]);
     x.beginPath(); x.moveTo(-AH.w / 2, 0); x.lineTo(-AH.w / 2, -AH.base); x.lineTo(-AH.w / 2 - 30, -AH.base); x.lineTo(0, -AH.base - AH.roof); x.lineTo(AH.w / 2 + 30, -AH.base); x.lineTo(AH.w / 2, -AH.base); x.lineTo(AH.w / 2, 0); x.closePath(); x.stroke(); x.restore();
     txt('21 CHURCH STREET · AN ATTIC HOUSE · 1930', cx, gy + 70, { s: 28, f: 'Adv', ls: 5, al: 'center', a: seg(drawK, .5, 1), id: 'hl' });
-    srcTag('DRAWING: OURS, ILLUSTRATIVE · AFTER THE ATTIC HOUSE DESIGN (VIRTUAL YALLOURN)', 60, 58, .8); items(t, s, s.items); return;
+    srcTag('DRAWING: ILLUSTRATIVE · AFTER THE ATTIC HOUSE DESIGN (VIRTUAL YALLOURN)', 60, 58, .8); items(t, s, s.items); return;
   }
   if (gone > 0) {   // Church Street isn't: the ground drops into the cut
     x.save(); x.fillStyle = '#0c0a08'; const d = eio(gone); x.beginPath(); x.moveTo(cx - 600 * d, gy); x.lineTo(cx - 420 * d, gy + 260 * d); x.lineTo(cx + 420 * d, gy + 260 * d); x.lineTo(cx + 600 * d, gy); x.fill(); x.restore();
@@ -112,7 +112,7 @@ function sHouse(t, s) {   // the elevation; phases by key times (scene-relative 
   if (tr > 0 && tr < 1) { const k = tr < .5 ? seg(tr, 0, .5) : seg(tr, .5, 1); if (k > 0 && k < 1) { const bx = truckAt(k);
     for (const off of [0, 520]) { const X = bx + off; x.fillStyle = '#2d2a25'; x.fillRect(X, gy - 52, 400, 22); x.fillStyle = '#4a4438'; x.fillRect(X + 400, gy - 120, 110, 90); x.fillStyle = '#6d7a7a'; x.fillRect(X + 436, gy - 110, 56, 34);
       x.fillStyle = '#111'; for (const wx of [50, 150, 330, 455]) { x.beginPath(); x.arc(X + wx, gy - 22, 24, 0, 7); x.fill(); } } } }
-  items(t, s, s.items); srcTag('DRAWING: OURS, ILLUSTRATIVE · STORY: VIRTUAL YALLOURN, "THE HOUSE WITH TWO LIVES"', 60, 58, .8);
+  items(t, s, s.items); srcTag('DRAWING: ILLUSTRATIVE · STORY: VIRTUAL YALLOURN, "THE HOUSE WITH TWO LIVES"', 60, 58, .8);
 }
 // ── maps: Gippsland ──
 function proj(v) { return ([lo, la]) => [lerp(v[4], v[6], (lo - v[0]) / (v[2] - v[0])), lerp(v[7], v[5], (la - v[1]) / (v[3] - v[1]))]; }
@@ -188,7 +188,7 @@ function sSeam(t, s) {
       txt('ON TOP OF THE COAL IT CAME TO BURN', 960, 300, { s: 44, f: 'Adv', ls: 5, c: C.brass, al: 'center', a: g, sh: 'rgba(0,0,0,.9)', id: 'ot' });
     }
   }
-  srcTag(s.tag ? 'PHOTO: ' + s.tag + ' · DIAGRAM: OURS, ILLUSTRATIVE' : 'DIAGRAM: OURS, ILLUSTRATIVE (NOT TO SCALE)', 60, 58, .7); items(t, s, s.items);
+  srcTag(s.tag ? 'PHOTO: ' + s.tag + ' · DIAGRAM: ILLUSTRATIVE' : 'DIAGRAM: ILLUSTRATIVE (NOT TO SCALE)', 60, 58, .7); items(t, s, s.items);
 }
 // ── a census of little houses: one house = 250 people ──
 const POP = [['1921', 138], ['1933', 2520], ['1947', 4119], ['1954', 5580], ['1961', 5010], ['1976', 1900, 'FEWER THAN 2,000'], ['1984', 0, 'LAST RESIDENT LEAVES']];
@@ -228,13 +228,9 @@ function sWords(t, s) {
     txt(s.src, X + 70, Y + 150, { s: 16, f: 'Mono', w: 600, ls: 1, c: C.ink2, id: 'ws' }); x.restore(); }
   srcTag(s.tag, 60, 58, .8); items(t, s, s.items);
 }
-// ── a quote card that is read aloud: the speaker's name, a small sound bar while the words play ──
+// ── a quote card: the words, who said them, the source (the narrator reads them) ──
 function sVCard(t, s) {
   const l = t - s.t0; if (s.img) { cover(IM[s.img], 0, 0, W, H, { z: lerp(1.06, 1.12, LK(t, s)), grade: 'b', fx: s.fx, fy: s.fy }); shade(0, 0, W, H, .74); }
-  const lines = s.q, fs = 54, lh = 72, w = Math.max(...lines.map(q => measure(q, { s: fs, it: 1 })), 620) + 170, h = 150 + lines.length * lh + 190, X = (W - w) / 2, Y = (H - h) / 2 - 40;
+  const lines = s.q, fs = 54, lh = 72, w = Math.max(...lines.map(q => measure(q, { s: fs, it: 1 })), 620) + 170, h = 150 + lines.length * lh + 150, X = (W - w) / 2, Y = (H - h) / 2 - 30;
   quoteCard({ q: lines, fs, who: s.who, role: s.role, src: s.src }, X, Y, w, seg(l, .2, .9), t);
-  const vk = seg(l, .6, 1.0), yy = Y + h - 34, playing = l > s.va && l < s.va + s.vd;
-  if (vk > 0) { x.save(); x.globalAlpha = vk; x.fillStyle = C.tagb;
-    for (let i = 0; i < 9; i++) { const hh = playing ? 6 + 16 * Math.abs(Math.sin(NOW * 7 + i * 1.7)) * (0.6 + .4 * Math.sin(i)) : 4; x.fillRect(X + 56 + i * 9, yy - hh / 2, 5, hh); }
-    txt(s.voice, X + 150, yy + 6, { s: 15, f: 'Mono', w: 600, ls: 2, c: C.ink2, id: 'vv' }); x.restore(); }
 }
