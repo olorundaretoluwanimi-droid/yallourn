@@ -43,3 +43,14 @@ Did your family live in Yallourn? Tell us your street, and where your house ende
 
 ## Cards and end screen
 Act 1 (~1:30): Elizabeth — "Another town a state built". Act 2 (~5:00): Wittenoom — "The town wiped off the map". End screen: Subscribe; Ford Geelong (Ep 3); Best for viewer.
+
+## Shorts (1080×1920, cut from the finished film)
+**Short 1 — artifact "yallourn-short1" on run 49464580862 (47.9 s), with the episode on 27 Dec.**
+Title: This house is from a town that doesn't exist anymore
+On screen: THE HOUSE GOT OUT. · Related video: Ep 4
+Pinned comment: The whole story of Yallourn is in the full episode, linked above. Do you live in a Yallourn house?
+
+**Short 2 — artifact "yallourn-short2" on run 49464587518 (53.7 s), Wed 30 Dec.**
+Title: In 1961, 5,000 people were told their town would be dug up
+On screen: 23 YEARS. · Related video: Ep 4
+Pinned comment: The full story is linked above. Did your family get the letter? Which street were you on?
