@@ -3,20 +3,19 @@
   "segs": [
    [
     0.0,
-    30.08,
+    47.9,
     null
    ]
   ],
-  "title": "THE LAST ENGINES.",
-  "hl": "ENGINES.",
-  "sub": "Ford Geelong · 26 September 2016",
+  "title": "THE HOUSE GOT OUT.",
+  "sub": "Yallourn, Victoria · 1930–1977",
   "lines": [
    [
-    "THE LAST",
+    "THE HOUSE",
     "EEE7D8"
    ],
    [
-    "ENGINES.",
+    "GOT OUT.",
     "E3B653"
    ]
   ]
@@ -24,36 +23,35 @@
  "2": {
   "segs": [
    [
-    190.033,
-    195.853,
-    "hook"
-   ],
-   [
-    198.933,
-    266.242,
+    286.4,
+    303.6,
     null
    ],
    [
-    671.125,
-    682.225,
+    310.8,
+    323.8,
+    null
+   ],
+   [
+    371.5,
+    379.0,
+    null
+   ],
+   [
+    500.8,
+    516.8,
     null
    ]
   ],
-  "title": "SHE ASKED FOR IT.",
-  "hl": "ASKED",
-  "sub": "Ford Geelong · 1932",
-  "hook": "In 1932, a farmer's wife wrote one letter to Ford.",
+  "title": "23 YEARS.",
+  "sub": "Yallourn, Victoria · 1961–1984",
   "lines": [
    [
-    "SHE",
-    "EEE7D8"
-   ],
-   [
-    "ASKED",
+    "23",
     "E3B653"
    ],
    [
-    "FOR IT.",
+    "YEARS.",
     "EEE7D8"
    ]
   ]
